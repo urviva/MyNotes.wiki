@@ -1,0 +1,6 @@
+# Common Aggregate Functions
+
+ Query to find total number of rows:
+
+|title|cost|duration|
+|A    |B   |C       |

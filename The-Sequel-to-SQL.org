@@ -81,6 +81,6 @@ O/P: Horror: 300
      Romance: 700
 
 #### Select genre, sum(cost) FROM Movies WHERE cost>=200 GROUP BY genre Having COUNT(*) > 1;
-
-      O/P: Horror: 200
+      
+     O/P: Horror: 200
      Romance: 700

@@ -8,6 +8,11 @@ mkdir store
 cd store
 git init
 
+#### How to start?
+$ git config --global user.name "Gregg Pollack"
+$ git config --global user.email gregg@codeschool.com
+$ git config --global color.ui true
+
 Question : 
 Jane creates  README.txt file 
 Add file to staging area 

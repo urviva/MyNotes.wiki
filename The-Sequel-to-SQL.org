@@ -152,7 +152,61 @@ Primary Key can be defined only once in table, whereas NOT NULL + UNIQUE can def
 
 |Movies|||    
 |---|---|---|                                                    
-|id|name|category|                                               
-|1|Half-off|Discount|                                           
-|2|Mantiee|Non-cash|                                             
-|3|trip|Merchandise                                                                               
+|id|title|                                             
+|1||                                           
+|2||                                             
+|3||
+
+|Promotions|||                                                     
+|---|---|---|                                                    
+|id|movie_id|name|category|                                              
+|1|1|Half-off|Discount|                                           
+|2|2|Mantiee|Non-cash|                                            
+|3|3|trip|Merchandise   
+
+#### It should give error if we try to insert data for movie_id in promotion database because it is foreign key of Movies database by creating REFERENCE 
+
+CREATE TABLE Promotions(it will not give error and this is bad data)
+( 
+id int PRIMARY KEY, 
+name varchar(50),
+category varchar(15)
+);
+
+CREATE TABLE Promotions(it willgive error)
+( 
+id int PRIMARY KEY, 
+movie_id int REFERENCEs movie(id)/Movies(database table name), 
+name varchar(50),
+category varchar(15)
+);
+
+####OR
+CREATE TABLE Promotions(it will give error)
+( 
+id int PRIMARY KEY, 
+movie_id int, 
+name varchar(50),
+category varchar(15)
+FOREIGN KEY(movie_id) REFERENCES movies 
+);
+
+#### We can delete the data of parent table whoes data is used in another table(Orphan)
+DELETE FROM Movies WHERE id=3; (error)
+
+DELETE FROM Promotions WHERE Movie_id=3;
+DELETE FROM Movies WHERE id=3; (no error)
+
+#### Check is used avoid to entry of negative data
+CREATE TABLE Promotions
+( 
+id int PRIMARY KEY CHECK (duration > 0), 
+name varchar(50),
+category varchar(15)
+);
+
+INSERT INTO Promotions(id,name,category)
+VALUES (-1, A, B1) (It should give error)
+     
+
+                                                                       

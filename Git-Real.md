@@ -1,0 +1,52 @@
+Git is distributed version control system 
+
+#### To get list of commands
+$ git help / $ git help config 
+
+#### How to create local rebo
+mkdir store
+cd store
+git init
+
+Question : 
+Jane creates  README.txt file 
+Add file to staging area 
+commit changes 
+Jan modifies README.txt and adds License 
+Add both file to staging area
+Commit changes 
+
+#### $ git Status (To check what is changed from last commit)
+
+####$ git add README.txt
+    $ git status( this time it will show README.txt as staged file) 
+
+#### Commit changes
+$ git commit -m "Create a README"( message saying what changes is made before doing commit) 
+This creates one timeline which is refered as 'On branch Master'
+
+#### Modify README.txt file and add LICENSE 
+Add: $ git add README.txt LICENSE 
+OR
+      $ git add --all 
+
+#### look at the history
+$ git log 
+
+#### Add the list of files
+$ git add <list of files>
+
+#### Add all files
+$ git add --all
+
+#### Add all txt files in current directory 
+$ git add *.txt
+
+#### Add all txt files in docs directory 
+$ git add docs/*.txt
+
+#### Add all files in docs directory 
+$ git add docs/
+
+#### Add all text files in the whole project 
+$ git add "*.txt"

@@ -84,3 +84,67 @@ O/P: Horror: 300
       
      O/P: Horror: 200
      Romance: 700
+
+## Identifying Constraints
+
+|Promotions|||
+|---|---|---|
+|id|name|category|
+|1|Half-off|Discount|
+|2|Mantiee|Non-cash|
+|3|Null|Merchandise|
+
+CREATE TABLE Promotions
+( 
+id int, 
+name varchar(50),
+category varchar(15)
+);
+
+It should give error if we run following query, but it is not giving any validation
+INSERT INTO Promotions(id, category) VALUES (3, Merchandise)
+
+#### After writing 'NOT NULL' it will give error
+CREATE TABLE Promotions
+( 
+id int, 
+name varchar(50) NOT NULL,
+category varchar(15)
+);
+
+#### To Insert Unique value
+
+CREATE TABLE Promotions
+( 
+id int, 
+name varchar(50) NOT NULL UNIQUE,
+category varchar(15)
+);
+
+#### Should not allow duplicate or NULL value
+|Promotions|||
+|---|---|---|
+|id|name|category|
+|1|Half-off|Discount|
+|2|Mantiee|Non-cash|
+|3|Null|Merchandise|
+|3|full|Merchandise|
+
+CREATE TABLE Promotions
+( 
+id int PRIMARY KEY, 
+name varchar(50),
+category varchar(15)
+);
+
+#### Difference between Primary Key and NOT NULL + UNIQUE
+Primary Key can be defined only once in table, whereas NOT NULL + UNIQUE can defined multiple times.
+
+## Creating Valid difference between 2 Tables:
+
+|Promotions|||                                 |Movies|||    
+|---|---|---|                                  |---|---|---|
+|id|name|category|                             |id|title|
+|1|Half-off|Discount|                          |1|..|
+|2|Mantiee|Non-cash|                           |2|..|
+|3|trip|Merchandise                            |3|..|

@@ -1,6 +1,59 @@
 # Common Aggregate Functions
 
- Query to find total number of rows:
-
+|Movies|||
+|---|---|---|
 |title|cost|duration|
-|A    |B   |C       |
+|A|100|1|
+|B|200|2|
+|C|300|3|
+|Null|400|4|
+
+#### Query to find total number of rows:
+Select count(*) FROM Movies; 
+
+O/P: 4 
+
+#### Query to find sum of rows:
+Select sum(cost) FROM Movies; 
+
+O/P: 1000
+
+#### Query to find average of rows:
+Select avg(cost) FROM Movies; 
+
+O/P: 250
+
+#### Query to find minimum of rows:
+Select min(cost) FROM Movies; 
+
+O/P: 100
+
+#### Query to find Maximum of rows:
+Select max(cost) FROM Movies; 
+
+O/P: 400
+
+#### Select min(cost), max(cost) FROM Movies;
+
+O/P: 100 400
+
+#### Select count(title) FROM Movies,
+
+O/P: 3 (Over here it won't count NULL)
+
+## Aggregate Functions Within SQL Clauses:
+
+|Movies|||
+|---|---|---|
+|title|cost|genre|
+|A|100|Horror|
+|B|200|Horror|
+|C|300|Romance|
+|Null|400|Romance|
+
+#### 'Group by' query is used to find total cost categorized by type of genre
+
+#### Select genre, sum(cost) FROM Movies GROUP BY genre;
+
+O/P: Horror: 300
+     Romance: 700

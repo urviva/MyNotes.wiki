@@ -142,9 +142,17 @@ Primary Key can be defined only once in table, whereas NOT NULL + UNIQUE can def
 
 ## Creating Valid difference between 2 Tables:
 
-|Promotions|||                                 |Movies|||    
-|---|---|---|                                  |---|---|---|
-|id|name|category|                             |id|title|
-|1|Half-off|Discount|                          |1|..|
-|2|Mantiee|Non-cash|                           |2|..|
-|3|trip|Merchandise                            |3|..|
+|Promotions|||                                                     
+|---|---|---|                                                    
+|id|name|category|                                              
+|1|Half-off|Discount|                                           
+|2|Mantiee|Non-cash|                                            
+|3|trip|Merchandise             
+
+
+|Movies|||    
+|---|---|---|                                                    
+|id|name|category|                                               
+|1|Half-off|Discount|                                           
+|2|Mantiee|Non-cash|                                             
+|3|trip|Merchandise                                                                               

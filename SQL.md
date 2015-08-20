@@ -260,6 +260,7 @@ VALUES (-1, A, B1) (It should give error)
 **NFR2**
 
 **Now we need to link this two tables in order**
+
 |Movie_Genres||                                                 
 |---|---|                                                   
 |movie_id|genre_id|                                             
@@ -275,6 +276,15 @@ Update movies SET duration= 150 WHERE id=2;
 **To add a genre to a movie**
 ```sql
 INSERT INTO Movies_Genres(movie_id, genre_id) VALUES(2,1)
+```
+
+**How to find genre for B**
+```sql
+Select id FROM movie WHERE title='B';
+
+Select genre_id FROM movie_genre WHERE movie_id=2;
+
+Select name FROM genre WHERE id IN(2,3);
 ```
 
 

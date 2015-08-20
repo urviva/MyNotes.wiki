@@ -287,5 +287,9 @@ Select genre_id FROM movie_genre WHERE movie_id=2;
 Select name FROM genre WHERE id IN(2,3);
 ```
 
+#### Three Different Types of Table Relationship:
+*1* One-to-One
+*2* One-to-Many
+*3* Many-to-Many
 
                                                                        

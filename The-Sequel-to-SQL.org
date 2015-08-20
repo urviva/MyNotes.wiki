@@ -9,14 +9,19 @@
 |Null|400|4|
 
 #### Query to find total number of rows:
-Select count(*) FROM Movies; 
+```sql
+Select count(*) FROM Movies;
+#O/P: 4 
+``` 
 
-O/P: 4 
+
 
 #### Query to find sum of rows:
+```sql
 Select sum(cost) FROM Movies; 
+#O/P: 1000
+```
 
-O/P: 1000
 
 #### Query to find average of rows:
 Select avg(cost) FROM Movies; 

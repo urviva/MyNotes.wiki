@@ -19,3 +19,11 @@ code snipet example
 
 
 I dont know what to do with this boodhu. I tried showing her my wiki syntax but this boodhu is just testing my patience. I really hope she makes fine notes that are properly syntaxed. Just god help me in order handle this bala.
+
+Urvi Names|Scores
+---|---
+Boodhu|1000
+Ganda|1000
+Dphod|1000
+Bhoot|1000
+Smart|0

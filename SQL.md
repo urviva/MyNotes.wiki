@@ -289,10 +289,10 @@ Select name FROM genre WHERE id IN(2,3);
 
 #### Three Different Types of Table Relationship:
 
-*1* One-to-One
+*1)* One-to-One
 
-*2* One-to-Many
+*2)* One-to-Many
 
-*3* Many-to-Many
+*3)* Many-to-Many
 
                                                                        

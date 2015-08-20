@@ -55,3 +55,12 @@ $ git add docs/
 
 #### Add all text files in the whole project 
 $ git add "*.txt"
+
+#### Command to show unstaged difference since last commit 
+git diff
+
+#### Command to see changes after putting file in staged
+git diff --stage
+
+#### command to add files after it is committed
+git reset --soft HEAD^

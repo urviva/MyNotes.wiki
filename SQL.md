@@ -227,4 +227,18 @@ INSERT INTO Promotions(id,name,category)
 VALUES (-1, A, B1) (It should give error)
 ```     
 
+## Normalization 
+- It is the process of reducing duplication in database table
+- First NFR: Tables must not contain repeating groups of data in one column   
+- Second NFR: Tables should not conatin redundancy(unnecessary repeating information)
+
+```sql
+NFR1
+|Promotions||||                                                     
+|---|---|---|---|                                                    
+|id|title|genre|duration|                                              
+|1|A|Romance|110|                                           
+|2|B|Adventure|120|                                            
+|3|B|Fantasy|120|  
+```
                                                                        

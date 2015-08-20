@@ -238,7 +238,7 @@ VALUES (-1, A, B1) (It should give error)
 |---|---|---|---|                                                    
 |id|title|genre|duration|                                              
 |1|A|Romance|110|                                           
-|2|B|Adventure|120|                                            
-|3|B|Fantasy|120|  
+|2|**B**|Adventure|**120**|                                            
+|3|**B**|Fantasy|**120**|  
 
                                                                        

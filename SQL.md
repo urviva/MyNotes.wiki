@@ -150,7 +150,7 @@ name varchar(50),
 category varchar(15)
 );
 ```
-#### Difference between Primary Key and NOT NULL + UNIQUE
+#### Difference between **`Primary Key`** and **`NOT NULL + UNIQUE**`
 Primary Key can be defined only once in table, whereas NOT NULL + UNIQUE can defined multiple times.
 
 ## Creating Valid difference between 2 Tables:

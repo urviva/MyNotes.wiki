@@ -102,6 +102,7 @@ Select genre, sum(cost) FROM Movies WHERE cost>=200 GROUP BY genre Having COUNT(
 |2|Mantiee|Non-cash|
 |3|Null|Merchandise|
 
+```sql
 CREATE TABLE Promotions
 ( 
 id int, 
@@ -119,17 +120,20 @@ id int,
 name varchar(50) NOT NULL,
 category varchar(15)
 );
+````
 
 #### To Insert Unique value
-
+'''sql
 CREATE TABLE Promotions
 ( 
 id int, 
 name varchar(50) NOT NULL UNIQUE,
 category varchar(15)
 );
+```
 
 #### Should not allow duplicate or NULL value
+
 |Promotions|||
 |---|---|---|
 |id|name|category|
@@ -138,13 +142,14 @@ category varchar(15)
 |3|Null|Merchandise|
 |3|full|Merchandise|
 
+```sql
 CREATE TABLE Promotions
 ( 
 id int PRIMARY KEY, 
 name varchar(50),
 category varchar(15)
 );
-
+```
 #### Difference between Primary Key and NOT NULL + UNIQUE
 Primary Key can be defined only once in table, whereas NOT NULL + UNIQUE can defined multiple times.
 
@@ -174,6 +179,7 @@ Primary Key can be defined only once in table, whereas NOT NULL + UNIQUE can def
 
 #### It should give error if we try to insert data for movie_id in promotion database because it is foreign key of Movies database by creating REFERENCE 
 
+```sql
 CREATE TABLE Promotions(it will not give error and this is bad data)
 ( 
 id int PRIMARY KEY, 
@@ -198,14 +204,18 @@ name varchar(50),
 category varchar(15)
 FOREIGN KEY(movie_id) REFERENCES movies 
 );
+```
 
 #### We can delete the data of parent table whoes data is used in another table(Orphan)
+```sql
 DELETE FROM Movies WHERE id=3; (error)
 
 DELETE FROM Promotions WHERE Movie_id=3;
 DELETE FROM Movies WHERE id=3; (no error)
+```
 
 #### Check is used avoid to entry of negative data
+```sql
 CREATE TABLE Promotions
 ( 
 id int PRIMARY KEY CHECK (duration > 0), 
@@ -215,6 +225,6 @@ category varchar(15)
 
 INSERT INTO Promotions(id,name,category)
 VALUES (-1, A, B1) (It should give error)
-     
+```     
 
                                                                        

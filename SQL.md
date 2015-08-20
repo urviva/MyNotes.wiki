@@ -241,4 +241,41 @@ VALUES (-1, A, B1) (It should give error)
 |2|**B**|Adventure|**120**|                                            
 |3|**B**|Fantasy|**120**|  
 
+**How to remove repeation**
+- This can be removed by creating two seperate tables
+
+|Movies|||                                                 
+|---|---|---|---|                                                    
+|id|title|duration|                                              
+|1|A|110|                                           
+|2|B|120|                                            
+
+|Genres||                                                 
+|---|---|                                                   
+|id|genre|                                             
+|1|Romance|                                           
+|2|Adventure|
+|3|Fantasy|
+
+**NFR2**
+
+**Now we need to link this two tables in order**
+|Movie_Genres||                                                 
+|---|---|                                                   
+|movie_id|genre_id|                                             
+|1|1|                                           
+|2|2|
+|3|3|
+
+**Updating the information**
+```sql
+Update movies SET duration= 150 WHERE id=2; 
+```
+
+**To add a genre to a movie**
+```sql
+INSERT INTO Movies_Genres(movie_id, genre_id) VALUES(2,1)
+```
+
+
                                                                        

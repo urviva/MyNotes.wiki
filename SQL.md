@@ -233,6 +233,7 @@ VALUES (-1, A, B1) (It should give error)
 - Second NFR: Tables should not conatin redundancy(unnecessary repeating information)
 
 **NFR1**
+
 |Promotions||||                                                     
 |---|---|---|---|                                                    
 |id|title|genre|duration|                                              

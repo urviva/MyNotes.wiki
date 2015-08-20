@@ -8,7 +8,7 @@
 |C|300|3|
 |Null|400|4|
 
-####Query to find total number of rows:
+### Query to find total number of rows:
 ```sql
 Select count(*) FROM Movies;
 #O/P: 4 
@@ -16,7 +16,7 @@ Select count(*) FROM Movies;
 
 
 
-####Query to find sum of rows:
+### Query to find sum of rows:
 
 ```sql
 Select sum(cost) FROM Movies; 

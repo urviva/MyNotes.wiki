@@ -1,4 +1,4 @@
-# Common Aggregate Functions
+## Common Aggregate Functions
 
 |Movies|||
 |---|---|---|

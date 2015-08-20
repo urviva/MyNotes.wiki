@@ -16,3 +16,6 @@ code snipet example
 - list1
 - list2
 - list3
+
+
+I dont know what to do with this boodhu. I tried showing her my wiki syntax but this boodhu is just testing my patience. I really hope she makes fine notes that are properly syntaxed. Just god help me in order handle this bala.

@@ -38,14 +38,13 @@ Select min(cost) FROM Movies;
 ```sql
 Select max(cost) FROM Movies; 
 #O/P: 400
+
+Select min(cost), max(cost) FROM Movies;
+#O/P: 100 400
+
+Select count(title) FROM Movies;
+#O/P: 3 (Over here it won't count NULL)
 ```
-#### Select min(cost), max(cost) FROM Movies;
-
-O/P: 100 400
-
-#### Select count(title) FROM Movies,
-
-O/P: 3 (Over here it won't count NULL)
 
 ## Aggregate Functions Within SQL Clauses:
 
@@ -57,12 +56,13 @@ O/P: 3 (Over here it won't count NULL)
 |C|300|Romance|
 |D|400|Romance|
 
-#### 'Group by' query is used to find total cost categorized by type of genre
+#### **`Group by`** query is used to find total cost categorized by type of genre
 
-#### Select genre, sum(cost) FROM Movies GROUP BY genre;
-
-O/P: Horror: 300
-     Romance: 700
+```sql
+Select genre, sum(cost) FROM Movies GROUP BY genre;
+#O/P: Horror: 300
+#     Romance: 700
+```
 
 |Movies|||
 |---|---|---|
@@ -73,23 +73,25 @@ O/P: Horror: 300
 |D|400|Romance|
 |E|500|Comedy|
 
-#### Select genre, sum(cost) FROM Movies GROUP BY genre;
+```sql
+Select genre, sum(cost) FROM Movies GROUP BY genre;
+#O/P: Horror: 300
+#     Romance: 700
+#     Comedy: 500
+```
 
-O/P: Horror: 300
-     Romance: 700
-     Comedy: 500
+#### Query for getting genre which has only appear more than once. This can be done using **`Having`** clause
+```sql      
+Select genre, sum(cost) FROM Movies GROUP BY genre Having COUNT(*) > 1;
+#O/P: Horror: 300
+#     Romance: 700
+```
 
-#### Query for getting genre which has only appear more than once. This can be done using 'Having' clause
-      
-     Select genre, sum(cost) FROM Movies GROUP BY genre Having COUNT(*) > 1;
-
-     O/P: Horror: 300
-     Romance: 700
-
-#### Select genre, sum(cost) FROM Movies WHERE cost>=200 GROUP BY genre Having COUNT(*) > 1;
-      
-     O/P: Horror: 200
-     Romance: 700
+```sql
+Select genre, sum(cost) FROM Movies WHERE cost>=200 GROUP BY genre Having COUNT(*) > 1;
+#O/P: Horror: 200
+#     Romance: 700
+```
 
 ## Identifying Constraints
 

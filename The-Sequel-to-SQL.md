@@ -8,7 +8,7 @@
 |C|300|3|
 |Null|400|4|
 
-### Query to find total number of rows:
+#### Query to find total number of rows:
 ```sql
 Select count(*) FROM Movies;
 #O/P: 4 
@@ -16,7 +16,7 @@ Select count(*) FROM Movies;
 
 
 
-### Query to find sum of rows:
+#### Query to find sum of rows:
 
 ```sql
 Select sum(cost) FROM Movies; 
@@ -25,20 +25,20 @@ Select sum(cost) FROM Movies;
 
 
 #### Query to find average of rows:
+```sql
 Select avg(cost) FROM Movies; 
-
-O/P: 250
-
+#O/P: 250
+```
 #### Query to find minimum of rows:
+```sql
 Select min(cost) FROM Movies; 
-
-O/P: 100
-
+#O/P: 100
+```
 #### Query to find Maximum of rows:
+```sql
 Select max(cost) FROM Movies; 
-
-O/P: 400
-
+#O/P: 400
+```
 #### Select min(cost), max(cost) FROM Movies;
 
 O/P: 100 400

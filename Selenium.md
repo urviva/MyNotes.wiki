@@ -26,4 +26,4 @@ Boodhu|1000
 Ganda|1000
 Dphod|1000
 Bhoot|1000
-Smart|0
+Smart|-1000

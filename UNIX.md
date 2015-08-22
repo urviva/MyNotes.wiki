@@ -103,3 +103,12 @@ key.txt  monitor.txt  mouse.txt
    - cd switches you into the directory you specify.
    - mkdir creates a new directory in the working directory.
    - touch creates a new file inside the working directory.
+
+#### ls-a: it list those files starting with . along with other files
+*Example*
+```sql
+$ ls                                                                                       
+action  comedy  drama  genres.txt                                                          
+$ ls -a                                                                                    
+.  ..  .preferences  action  comedy  drama  genres.txt   
+```

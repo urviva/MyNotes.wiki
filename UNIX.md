@@ -11,8 +11,9 @@
 - Parent directory can contain another child directories and each child directory can contain other child directory. 
 
 #### pwd(print working directory): it gives the name of directory in which currently you are in 
-```sql
+
 *Example*
+```sql
 pwd
 o/p: /home/ccuser/workspace/blog
 ls
@@ -20,8 +21,9 @@ o/p: 2014 2015 harware.txt (Directories and files of blog directory)
 ```
 
 #### cd: change directory. It changes the working directory
-```sql
+
 *Example*
+```sql
 ls
 2014 2015 harware.txt
 cd 2015

@@ -66,5 +66,15 @@ $ cd ..
 $ pwd                                                                                                   
 /home/ccuser/workspace/blog/2015/jan 
 Question :  cd jan/memory ??
+```
+#### mkdir(make directory)
 
+*Example*
+```sql
+/home/ccuser/workspace/blog/2015/jan 
+mkdir media
+ls
+media
+pwd
+/home/ccuser/workspace/blog/2015/jan/media
 ```

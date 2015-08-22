@@ -33,3 +33,18 @@ cd feb
 ls
 a.txt b.txt (now it is in feb) 
 ```
+
+
+*Example*
+```sql
+$ ls                                                                                                    
+2014  2015  hardware.txt                                                                                
+$ pwd                                                                                                   
+/home/ccuser/workspace/blog                                                                             
+$ cd 2015                                                                                               
+$ ls                                                                                                    
+feb  jan  motherboard.txt                                                                               
+$ cd jan/memory/                                                                                        
+$ pwd                                                                                                   
+/home/ccuser/workspace/blog/2015/jan/memory   
+```

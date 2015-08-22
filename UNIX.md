@@ -117,3 +117,20 @@ $ ls -a
 - -t - order files and directories by the time they were last modified.
 
 *Note*: can be used in group as ls -alt
+
+####cp: Copies file or directories 
+$ ls                                                                                                      
+action  comedy  drama  genres.txt                                                                         
+$ cd drama/biopic/                                                                                        
+$ ls                                                                                                      
+cleopatra.txt  frida.txt  lincoln.txt  notorious.txt  ray.txt                                             
+$ cp frida.txt lincoln.txt (Here we copy contents of f to l)
+
+- to copy multiple files from one directory to the another
+cp biopic/ray.txt biopic/notorious.txt historical/(file name ray and notorious will get copied from biopic directory to the notorious directory
+
+```sql
+Navigate sub directory of comedy to action
+action  comedy  drama  genres.txt   
+cd ../../action/
+```

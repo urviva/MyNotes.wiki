@@ -104,7 +104,7 @@ key.txt  monitor.txt  mouse.txt
    - mkdir creates a new directory in the working directory.
    - touch creates a new file inside the working directory.
 
-#### ls-a: it list those files starting with . along with other files
+#### ls-a(option): it list those files starting with . along with other files
 *Example*
 ```sql
 $ ls                                                                                       
@@ -112,3 +112,6 @@ action  comedy  drama  genres.txt
 $ ls -a                                                                                    
 .  ..  .preferences  action  comedy  drama  genres.txt   
 ```
+- -a - lists all contents, including hidden files and directories
+- -l - lists all contents of a directory in long format
+- -t - order files and directories by the time they were last modified.

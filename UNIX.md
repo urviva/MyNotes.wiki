@@ -1,0 +1,33 @@
+## UNIX
+
+- CMD is fully text based
+- $ is called shell prompt
+- Ls: looks for the folder in which currently you are 
+
+#### Filesystem:
+
+- computer files and directories are organized by filesystem in tree format 
+- The first directory in filesystem is root directory or parent directory for all other child directory
+- Parent directory can contain another child directories and each child directory can contain other child directory. 
+
+#### pwd(print working directory): it gives the name of directory in which currently you are in 
+```sql
+*Example*
+pwd
+o/p: /home/ccuser/workspace/blog
+ls
+o/p: 2014 2015 harware.txt (Directories and files of blog directory)
+```
+
+#### cd: change directory. It changes the working directory
+```sql
+*Example*
+ls
+2014 2015 harware.txt
+cd 2015
+ls
+feb jan m.txt (now it is in 2015)
+cd feb
+ls
+a.txt b.txt (now it is in feb) 
+```

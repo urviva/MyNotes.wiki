@@ -46,5 +46,5 @@ $ ls
 feb  jan  motherboard.txt                                                                               
 $ cd jan/memory/                                                                                        
 $ pwd                                                                                                   
-/home/ccuser/workspace/blog/2015/jan/memory   
+/home/ccuser/workspace/blog/2015/jan/memory( we have changed to 2015 directory to jan and jan to memory.By executing pwd it is showing the currect directory which is memory)   
 ```

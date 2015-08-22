@@ -115,3 +115,5 @@ $ ls -a
 - -a - lists all contents, including hidden files and directories
 - -l - lists all contents of a directory in long format
 - -t - order files and directories by the time they were last modified.
+
+*Note*: can be used in group as ls -alt

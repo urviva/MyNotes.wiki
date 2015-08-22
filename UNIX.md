@@ -78,3 +78,21 @@ media
 pwd
 /home/ccuser/workspace/blog/2015/jan/media
 ```
+### Touch(touch filename.txt) is used to make the file
+
+*Example*
+```sql
+$ ls                                                                                                   
+2014  2015  hardware.txt                                                                               
+$ cd 2014                                                                                              
+$ ls                                                                                                   
+dec                                                                                                    
+$ cd dec                                                                                               
+$ ls                                                                                                   
+monitor.txt  mouse.txt                                                                                 
+$ pwd                                                                                                  
+/home/ccuser/workspace/blog/2014/dec 
+$ touch key.txt                                                                                        
+$ ls                                                                                                   
+*key.txt*  monitor.txt  mouse.txt    
+```

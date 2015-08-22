@@ -48,3 +48,23 @@ $ cd jan/memory/
 $ pwd                                                                                                   
 /home/ccuser/workspace/blog/2015/jan/memory( we have changed to 2015 directory to jan and jan to memory.By executing pwd it is showing the currect directory which is memory)   
 ```
+#### cd ..
+
+*Example*
+```sql
+$ ls                                                                                                    
+2014  2015  hardware.txt                                                                                
+$ cd 2015                                                                                               
+$ ls                                                                                                    
+feb  jan  motherboard.txt                                                                               
+$ pwd                                                                                                   
+/home/ccuser/workspace/blog/2015                                                                        
+$ cd jan/memory/                                                                                        
+$ pwd                                                                                                   
+/home/ccuser/workspace/blog/2015/jan/memory                                                             
+$ cd ..                                                                                                 
+$ pwd                                                                                                   
+/home/ccuser/workspace/blog/2015/jan 
+Question :  cd jan/memory ??
+
+```

@@ -11,7 +11,7 @@
 - Parent directory can contain another child directories and each child directory can contain other child directory. 
 
 #### pwd
-- pwd(print working directory)
+- `pwd` (print working directory)
 - It gives the directory path in which currently you are in 
 
 *Example*
@@ -22,7 +22,9 @@ ls
 o/p: 2014 2015 harware.txt (Directories and files of blog directory)
 ```
 
-#### cd: change directory. It changes the working directory
+#### cd
+- `cd` (change directory)
+- It changes the working directory
 
 *Example*
 ```bash
@@ -51,6 +53,7 @@ $ pwd
 /home/ccuser/workspace/blog/2015/jan/memory( we have changed to 2015 directory to jan and jan to memory.By executing pwd it is showing the currect directory which is memory)   
 ```
 #### cd ..
+- It moves one directory back to current directory  
 
 *Example*
 ```bash
@@ -69,7 +72,8 @@ $ pwd
 /home/ccuser/workspace/blog/2015/jan 
 Question :  cd jan/memory ??
 ```
-#### mkdir(make directory)
+#### mkdir
+- `mkdir` (make directory)
 
 *Example*
 ```bash
@@ -80,7 +84,9 @@ media
 pwd
 /home/ccuser/workspace/blog/2015/jan/media
 ```
-### Touch(touch filename.txt) is used to make the file
+#### touch
+- `touch` (touch filename.txt) 
+- It is used to make the new file
 
 *Example*
 ```bash
@@ -106,7 +112,9 @@ key.txt  monitor.txt  mouse.txt
    - mkdir creates a new directory in the working directory.
    - touch creates a new file inside the working directory.
 
-#### ls-a(option): it list those files starting with . along with other files
+#### ls-a(option)
+- It list those files starting with . along with other files
+
 *Example*
 ```bash
 $ ls                                                                                       
@@ -120,7 +128,8 @@ $ ls -a
 
 *Note*: can be used in group as ls -alt
 
-####cp: Copies file or directories 
+####cp
+- `cp` It copies file or directories 
 $ ls                                                                                                      
 action  comedy  drama  genres.txt                                                                         
 $ cd drama/biopic/                                                                                        
@@ -136,3 +145,50 @@ Navigate sub directory of comedy to action
 action  comedy  drama  genres.txt   
 cd ../../action/
 ```
+
+#### cp * satire/
+- It copies all directories and files in satire directory
+
+#### cp m*.txt scifi/
+- It copies all directories starting with m and ending with txt in scifi 
+
+#### Move
+- mv is used in two ways:
+
+**1)** to move file of from one directory to another 
+mv superman.txt superhero/ 
+**2)** to change/move the name of file to another name
+mv wonderwoman.txt batman.txt superhero/
+
+#### Remove
+- rm delete files and directories
+rm waterboy.txt
+- The -r stands for "recursive," and it's used to delete a directory and all of its child directories.
+rm -r comedy
+
+####Summary
+**Options modify the behavior of commands:**
+- ls -a lists all contents of a directory, including hidden files and directories
+- ls -l lists all contents in long format
+- ls -t orders files and directories by the time they were last modified
+- Multiple options can be used together, like ls -alt
+**From the command line, you can also copy, move, and remove files and directories:**
+- cp copies files
+- mv moves and renames files
+- rm removes files
+- rm -r removes directories
+**Wildcards are useful for selecting groups of files and directories**
+
+#### echo and cat
+```bash
+$ echo "Hello" > hello.txt  ( > redirects standard output to the file name hello.txt)                                                                                    
+$ cat hello.txt  (It output the contents of the terminal)                                                                                             
+Hello                                                                                                                                                                                                                       
+$ echo hello (it echoes the exact word)                                                                                                    
+hello 
+$ cat oceans.txt > continents.txt(it overwrites the contents of continents with oceans)
+$ cat glaciers.txt >> rivers.txt(>> takes the standard output of the command on the left and appends (adds) it to the file on the right)
+
+``` 
+
+ 

@@ -1,19 +1,21 @@
 ## UNIX
 
-- CMD is fully text based
-- $ is called shell prompt
-- Ls: looks for the folder in which currently you are 
+- `CMD` is fully text based
+- `$` is called shell prompt
+- `ls` looks for files and directories in which currently you are 
 
-#### Filesystem:
+#### Filesystem
 
-- computer files and directories are organized by filesystem in tree format 
+- computer files and directories are organized by **filesystem** in tree format 
 - The first directory in filesystem is root directory or parent directory for all other child directory
 - Parent directory can contain another child directories and each child directory can contain other child directory. 
 
-#### pwd(print working directory): it gives the name of directory in which currently you are in 
+#### pwd
+- pwd(print working directory)
+- It gives the directory path in which currently you are in 
 
 *Example*
-```sql
+```bash
 pwd
 o/p: /home/ccuser/workspace/blog
 ls
@@ -23,7 +25,7 @@ o/p: 2014 2015 harware.txt (Directories and files of blog directory)
 #### cd: change directory. It changes the working directory
 
 *Example*
-```sql
+```bash
 ls
 2014 2015 harware.txt
 cd 2015
@@ -36,7 +38,7 @@ a.txt b.txt (now it is in feb)
 
 
 *Example*
-```sql
+```bash
 $ ls                                                                                                    
 2014  2015  hardware.txt                                                                                
 $ pwd                                                                                                   
@@ -51,7 +53,7 @@ $ pwd
 #### cd ..
 
 *Example*
-```sql
+```bash
 $ ls                                                                                                    
 2014  2015  hardware.txt                                                                                
 $ cd 2015                                                                                               
@@ -70,7 +72,7 @@ Question :  cd jan/memory ??
 #### mkdir(make directory)
 
 *Example*
-```sql
+```bash
 /home/ccuser/workspace/blog/2015/jan 
 mkdir media
 ls
@@ -81,7 +83,7 @@ pwd
 ### Touch(touch filename.txt) is used to make the file
 
 *Example*
-```sql
+```bash
 $ ls                                                                                                   
 2014  2015  hardware.txt                                                                               
 $ cd 2014                                                                                              
@@ -106,7 +108,7 @@ key.txt  monitor.txt  mouse.txt
 
 #### ls-a(option): it list those files starting with . along with other files
 *Example*
-```sql
+```bash
 $ ls                                                                                       
 action  comedy  drama  genres.txt                                                          
 $ ls -a                                                                                    
@@ -129,7 +131,7 @@ $ cp frida.txt lincoln.txt (Here we copy contents of f to l)
 - to copy multiple files from one directory to the another
 cp biopic/ray.txt biopic/notorious.txt historical/(file name ray and notorious will get copied from biopic directory to the notorious directory
 
-```sql
+```bash
 Navigate sub directory of comedy to action
 action  comedy  drama  genres.txt   
 cd ../../action/

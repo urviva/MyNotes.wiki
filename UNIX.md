@@ -188,7 +188,93 @@ $ echo hello (it echoes the exact word)
 hello 
 $ cat oceans.txt > continents.txt(it overwrites the contents of continents with oceans)
 $ cat glaciers.txt >> rivers.txt(>> takes the standard output of the command on the left and appends (adds) it to the file on the right)
-
+$ cat < lakes.txt(< takes the standard input from the file on the right and inputs it into the program on the left. Here, lakes.txt is the standard input for the cat command. The standard output appears in the terminal)
 ``` 
 
- 
+```bash
+How to count the number of lines, words, and characters in the file ?
+- This can done using wc command written after the |
+$ cat volcanoes.txt | wc
+How to tranfer word,lines/characters count to another file?
+- Ths can be done using multiple | 
+$ cat volcanoes.txt | wc | cat > islands.txt
+$ cat islands.txt                                                                                                
+     17      26     204 
+``` 
+
+**cat< filename.txt is same as cat filename.txt(both output the contents of the file**
+
+#### sorting
+```bash
+$ sort lakes.txt
+- it used sort the file in alphabetical order
+$ cat lakes.txt | sort > sorted-lakes.txt
+- command takes the standard output from cat lakes.txt and "pipes" it to sort. The standard output of sort is redirected to sorted-lakes.txt.
+```
+
+#### uniq
+**1)**it is used to get uniq value instead of two repeating values 
+```bash
+$ cat deserts.txt                                                                                                
+Arctic Desert                                                                                                    
+Sahara Desert                                                                                                    
+Sahara Desert                                                                                                    
+Arabian Desert  
+
+$ uniq deserts.txt                                                                                               
+Arctic Desert                                                                                                    
+Sahara Desert                                                                                                    
+Arabian Desert                                                                                                   
+```
+
+**2)** It is used sort the contents of file along with unique value
+```bash
+$ sort deserts.txt | uniq
+```
+
+**3)** It is used to sort, unique and send filtered contents to uniq-deserts.txt 
+```bash
+sort deserts.txt | uniq > uniq-deserts.txt
+```
+
+#### grep
+- `grep` stands for "global regular expression print"
+- It gives the output after matching the given pattern.
+- -i is used to get output even it is case sensitive
+
+```bash
+$ grep Mount mountains.txt(it will output the contents having Mount)
+$ grep -i Mount mountains.txt(it will output the contents having Mount as well as mount)
+```
+
+## D 
+$ grep -R Arctic /home/ccuser/workspace/geography
+$ grep -Rl Arctic /home/ccuser/workspace/geography
+
+#### sed
+- It stands for string editor 
+- It is similar to "find and replace".
+```bash
+'s/snow/rain/':
+
+s: stands for "substitution". it is always used when using sed for substitution.
+snow: the search string, the text to find.
+rain: the replacement string, the text to add in place.
+
+$ sed 's/snow/rain/g' forests.txt
+- g stands for global
+- It replaces all snow with rain
+```
+
+####Summary
+**The common redirection commands are:**
+- > redirects standard output of a command to a file, overwriting previous content.
+- >> redirects standard output of a command to a file, appending new content to old content.
+- < redirects standard input to a command.
+- | redirects standard output of a command to another command.
+
+**A number of other commands are powerful when combined with redirection commands:**
+- sort: sorts lines of text alphabetically.
+- uniq: filters duplicate, adjacent lines of text.
+- grep: searches for a text pattern and outputs it.
+- sed : searches for a text pattern, modifies it, and outputs it.

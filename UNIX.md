@@ -278,3 +278,11 @@ $ sed 's/snow/rain/g' forests.txt
 - uniq: filters duplicate, adjacent lines of text.
 - grep: searches for a text pattern and outputs it.
 - sed : searches for a text pattern, modifies it, and outputs it.
+
+- The command nano hello.txt opens a new text file named hello.txt in the nano text editor.
+- "Hello, I am nano" is a text string entered in nano through the cursor.
+- The menu of keyboard commands at the bottom of the window allow us to save changes to hello.txt and exit nano. The ^ stands for the Ctrl key.
+- Ctrl + O saves a file. 'O' stands for output.
+- Ctrl + X exits the nano program. 'X' stands for exit.
+- Ctrl + G opens a help menu.
+- clear clears the terminal window, moving the command prompt to the top of the 

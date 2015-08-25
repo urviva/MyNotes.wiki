@@ -286,3 +286,15 @@ $ sed 's/snow/rain/g' forests.txt
 - Ctrl + X exits the nano program. 'X' stands for exit.
 - Ctrl + G opens a help menu.
 - clear clears the terminal window, moving the command prompt to the top of the 
+
+#### ~/.bash_profile
+
+- ~/.bash_profile is the name of file used to store environment settings.
+- The ~ represents the user's home directory.
+- The . indicates a hidden file.
+
+```bash
+nano ~/.bash_profile
+It opens bash_profile in nano
+echo "Hi"()
+```

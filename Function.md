@@ -92,4 +92,10 @@ O/P:
 None
 ```
 
-****
+**None is seen in output when print sum(myList) is executed because there is no value to return**
+
+#### return
+- `return` is only written inside the function
+- `return` does not print value in the console
+- `return` cannot be written outside of the function
+- Again `return` is only written within a function. When you write `return` **inside** the `for` loop, first time when you encounter the `return` in first loop, it will `return` a value to the function and the function ends. If `return` is written **outside** of the `for` loop, then once the entire `for` loop is executed, it will encounter `return` and the value to the function is then returned

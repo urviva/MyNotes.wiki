@@ -10,8 +10,8 @@
 
 ####=> sum(myList)
 ```python
-# Example where function is not called
-# This will not print anything because function is not called
+# Example where function is not executed
+# This will not print anything because function is not executed
 myList = [1,2,3]
 
 def sum(list):
@@ -23,10 +23,10 @@ def sum(list):
 O/p: ----
 ```
 
-**There are two ways to call function sum(myList) and print sum(myList)**
+**There are two ways to execute function sum(myList) and print sum(myList)**
 
 ```python
-# Example where function is called using print inside the for loop
+# Example where function is executed using print inside the for loop
 myList = [1,2,3]
 
 def sum(list):
@@ -43,7 +43,7 @@ O/P:
 ```
 
 ```python
-# Example where function is called using print outside the for loop
+# Example where function is executed using print outside the for loop
 myList = [1,2,3]
 
 def sum(list):
@@ -59,7 +59,7 @@ O/P:
 
 ####=> print sum(myList)
 ```python
-# Example where function is called using print **inside** the for loop
+# Example where function is  executed using print **inside** the for loop
 myList = [1,2,3]
 
 def sum(list):
@@ -77,7 +77,7 @@ None
 ```
 
 ```python
-# Example where function is called using print **outside** the for loop
+# Example where function is executed using print **outside** the for loop
 myList = [1,2,3]
 
 def sum(list):
@@ -91,3 +91,5 @@ O/P:
 6
 None
 ```
+
+****

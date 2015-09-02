@@ -7,7 +7,11 @@
 - `print` prints the value in the console.
 - If there is no `print` in the code, then no value gets printed.
 - If print is in the function, but function is not executed then nothing is printed in the console.
+
+####=> sum(myList)
 ```python
+# Example where function is not called
+# This will not print anything because function is not called
 myList = [1,2,3]
 
 def sum(list):
@@ -15,6 +19,75 @@ def sum(list):
 	for item in list:
 		total = total + item
 		print total
+
+O/p: ----
 ```
 
 **There are two ways to call function sum(myList) and print sum(myList)**
+
+```python
+# Example where function is called using print inside the for loop
+myList = [1,2,3]
+
+def sum(list):
+	total = 0
+	for item in list:
+		total = total + item
+		print total
+sum(myList)
+
+O/P:
+1
+3
+6
+```
+
+```python
+# Example where function is called using print outside the for loop
+myList = [1,2,3]
+
+def sum(list):
+	total = 0
+	for item in list:
+		total = total + item
+        print total
+sum(myList)
+
+O/P:
+6
+```
+
+####=> print sum(myList)
+```python
+# Example where function is called using print **inside** the for loop
+myList = [1,2,3]
+
+def sum(list):
+	total = 0
+	for item in list:
+		total = total + item
+		print total
+print sum(myList)
+
+O/P:
+1
+3
+6
+None
+```
+
+```python
+# Example where function is called using print **outside** the for loop
+myList = [1,2,3]
+
+def sum(list):
+	total = 0
+	for item in list:
+		total = total + item
+        print total
+Print sum(myList)
+
+O/P:
+6
+None
+```
